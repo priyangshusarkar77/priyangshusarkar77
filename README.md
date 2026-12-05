@@ -37,11 +37,11 @@
 ### 📌 Featured projects
 | Project | What it does |
 |---|---|
-| [Samsung PRISM](https://github.com/priyangshusarkar77/Samsung-prism) | ML project built under the Samsung PRISM program |
-| [Predicting User Interest in Online Ads](https://github.com/priyangshusarkar77/Prediction-of-User-Interest-and-Response-in-Online-Display-Advertisement-Using-Artificial-Intelligen) | Click-through-rate (CTR) prediction for online display advertising |
-| [Commodity Price Forecasting](https://github.com/priyangshusarkar77/Taiyo.AI-Assignment) | Time-series forecasting of commodity prices (oil, gas, metals) with covariates |
-| [Dhvani R&D Solutions](https://github.com/priyangshusarkar77/Dhvani-Research-And-Development-Solutions) | ML work for Dhvani Research, an IIT Madras–incubated company |
-| [Cursor Movement on Object Motion](https://github.com/priyangshusarkar77/Cursor-movement-on-object-motion) | Python project that moves the cursor by tracking object motion |
+| [Samsung PRISM](https://github.com/priyangshusarkar77/Samsung-prism) | Samsung R&D Bangalore project: domain-aware image augmentation pipelines for deep learning models |
+| [Gesture-Controlled Virtual Mouse](https://github.com/priyangshusarkar77/Cursor-movement-on-object-motion) | Control the cursor, clicks, volume and brightness with hand gestures (OpenCV + MediaPipe) |
+| [Ad Response Prediction](https://github.com/priyangshusarkar77/Prediction-of-User-Interest-and-Response-in-Online-Display-Advertisement-Using-Artificial-Intelligen) | Compared 6 ML classifiers for ad response prediction; SVM best at **90%** accuracy |
+| [Natural Gas Drivers & World Bank Risk](https://github.com/priyangshusarkar77/Taiyo.AI-Assignment) | XGBoost feature importance for gas prices + TF-IDF/SVM project-cancellation classifier |
+| [Dhvani Research CV Tasks](https://github.com/priyangshusarkar77/Dhvani-Research-And-Development-Solutions) | Image defect detection (OpenCV) and YOLOv3 object detection on 500 images |
 
 ### 📊 GitHub stats
 <p align="center">
