@@ -1,5 +1,8 @@
-<h1 align="center">Hi, I'm Priyangshu Sarkar 👋</h1>
-<h3 align="center">Data Scientist · B.E. Computer Science (AI & ML) · ML Researcher</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Priyangshu%20Sarkar&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20ML%20Researcher&descAlignY=58&descSize=18" width="100%"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Machine+Learning+%7C+Deep+Learning+%7C+NLP;Research+paper+accepted+at+SARC;Samsung+PRISM+project+contributor;B.E.+Computer+Science+(AI+%26+ML)" alt="Typing SVG"/>
+</p>
 
 <p align="center">
   <a href="mailto:priyangshusarkar07@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -45,5 +48,11 @@
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=priyangshusarkar77&show_icons=true&theme=tokyonight&hide_border=true"/>
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyangshusarkar77&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=priyangshusarkar77&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=priyangshusarkar77&color=36BCF7&style=flat-square&label=Profile+views"/>
+</p>
 
-<p align="center"><i>⭐ Thanks for visiting!</i></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
